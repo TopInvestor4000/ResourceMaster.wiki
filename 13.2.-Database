@@ -1,0 +1,75 @@
+Absolutely! Here's the same MADR-style markdown file, but formatted using the MADR template found in the official ADR/MADR GitHub repository:
+
+# 1. Database Selection (PostgreSQL over MongoDB)
+
+status: accepted
+date: 03.03.2023
+deciders: widmefa2, schoetim, puthafel, nimalpan, osswamat
+consulted: hombema2
+informed: grafflo, oberlthi
+
+## Context  and Problem Statement
+
+Our development team is building a new application that requires a reliable and scalable database to store and manage data. We evaluated several database management systems and narrowed our options down to PostgreSQL and MongoDB.
+
+## Decision Drivers
+- ACID Compliance
+- Data Modeling
+- Maturity and Stability
+
+## Considered Options
+- PostgreSQL
+- MongoDB
+
+## Decision Outcome
+
+After careful consideration, we have decided to use PostgreSQL as our database management system.
+
+## Consequences
+
+### Positive Consequences
+
+- PostgreSQL is ACID-compliant, providing a strong guarantee of data consistency and reliability, especially in complex transactions.
+- PostgreSQL has a more structured approach to data modeling, which makes it easier to enforce data constraints and relationships.
+- PostgreSQL has a large and active open-source community, which provides a high level of stability, security, and performance.
+
+### Negative Consequences
+
+- Our development team will need to learn PostgreSQL and become familiar with its data modeling, querying, and administration.
+- While PostgreSQL is highly scalable, it may not be as well-suited for certain types of high-velocity, high-volume applications that require real-time analytics and data processing. MongoDB's flexible schema-less data model can be an advantage in these scenarios.
+
+
+## Validation
+The compliance with the ADR is validated by ways of internal reviews.
+
+## Pros and Cons of the Options
+
+### PostgreSQL
+
+#### Pros
+
+- ACID compliance
+- Structured data modeling
+- Large and active open-source community
+
+#### Cons
+
+- Steeper learning curve
+- May not be as well-suited for certain high-velocity, high-volume applications
+
+### MongoDB
+
+#### Pros
+
+- Flexible schema-less data model
+- Can be a better fit for certain high-velocity, high-volume applications
+
+#### Cons
+
+- Designed for eventual consistency, which can make it harder to maintain data integrity
+- Relatively new database technology, and its ecosystem is still evolving
+
+## Links
+
+- [PostgreSQL official website](https://www.postgresql.org/)
+- [MongoDB official website](https://www.mongodb.com/)
